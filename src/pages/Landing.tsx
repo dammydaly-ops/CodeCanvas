@@ -30,7 +30,7 @@ const Landing = () => {
                             <h1 className='text-6xl text-white'>Unleash your creativity with</h1>
                             <h1 className='text-8xl text-white '>CodeCanvas</h1>
                         </div>
-                        <div className="flex items-center justify-start flex-col w-full h-full bg-blue-800">
+                        <div className="flex items-center justify-start flex-col w-full h-full ">
                         </div>
                     </div>
                 </div>
