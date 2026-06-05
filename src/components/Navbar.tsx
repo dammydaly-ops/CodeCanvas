@@ -29,7 +29,7 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2 group">
-          <div className="w-9 h-9 rounded-xl bg-linear-to-br from-orange-500 to-amber-400 flex items-center justify-center shadow-md shadow-orange-300/40 group-hover:scale-110 transition-transform duration-300">
+          <div className="w-9 h-9 rounded-xl bg-linear-to-br from-black/80 to-purple-400 flex items-center justify-center shadow-md shadow--300/40 group-hover:scale-110 transition-transform duration-300">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
               <path
                 d="M7 3C7 3 4 6 4 10C4 13.31 6.69 16 10 16C11.32 16 12.55 15.56 13.54 14.83L19.41 20.7L20.83 19.29L14.96 13.42C15.61 12.48 16 11.29 16 10C16 6 13 3 13 3H7Z"
@@ -43,7 +43,7 @@ const Navbar = () => {
               scrolled ? "text-gray-900" : "text-white"
             }`}
           >
-            Code<span className="text-orange-400">Canvas</span>
+            Code<span className="text--400">Canvas</span>
           </span>
         </Link>
 
@@ -53,7 +53,7 @@ const Navbar = () => {
             <a
               key={item.label}
               href={item.href}
-              className={`text-sm font-medium transition-colors duration-300 hover:text-orange-400 ${
+              className={`text-sm font-medium transition-colors duration-300 hover:text--400 ${
                 scrolled ? "text-gray-600" : "text-white/80"
               }`}
             >
@@ -65,7 +65,7 @@ const Navbar = () => {
           <a
               key={"contact"}
               href={"#"}
-              className={`text-sm font-medium transition-colors duration-300 hover:text-orange-400 ${
+              className={`text-sm font-medium transition-colors duration-300 hover:text--400 ${
                 scrolled ? "text-gray-600" : "text-white/80"
               }`}
             >
@@ -79,7 +79,7 @@ const Navbar = () => {
             href="#login"
             className={`text-sm font-medium px-5 py-2.5 rounded-full transition-all duration-300 ${
               scrolled
-                ? "text-gray-700 hover:text-orange-500"
+                ? "text-gray-700 hover:text--500"
                 : "text-white/90 hover:text-white"
             }`}
           >
@@ -87,7 +87,7 @@ const Navbar = () => {
           </a>
           <a
             href="#signup"
-            className="text-sm font-semibold px-6 py-2.5 rounded-full bg-linear-to-r from-orange-500 to-amber-400 text-white shadow-md shadow-orange-300/40 hover:shadow-orange-300/60 hover:scale-105 transition-all duration-300"
+            className="text-sm font-semibold px-6 py-2.5 rounded-full bg-linear-to-r from-black/80 to-purple-400 text-white shadow-md shadow--300/40 hover:shadow--300/60 hover:scale-105 transition-all duration-300"
           >
             Get Started Free
           </a>
@@ -129,7 +129,7 @@ const Navbar = () => {
               key={item.label}
               href={item.href}
               onClick={() => setMenuOpen(false)}
-              className="text-gray-700 font-medium py-2 border-b border-gray-100 hover:text-orange-500 transition-colors"
+              className="text-gray-700 font-medium py-2 border-b border-gray-100 hover:text--500 transition-colors"
             >
               {item.label}
             </a>
@@ -137,13 +137,13 @@ const Navbar = () => {
           <div className="flex flex-col gap-3 pt-2">
             <a
               href="#login"
-              className="text-center text-gray-700 font-medium py-2.5 rounded-full border border-gray-200 hover:border-orange-300 transition-all"
+              className="text-center text-gray-700 font-medium py-2.5 rounded-full border border-gray-200 hover:border--300 transition-all"
             >
               Log In
             </a>
             <a
               href="#signup"
-              className="text-center font-semibold py-2.5 rounded-full bg-gradient-to-r from-orange-500 to-amber-400 text-white shadow-md"
+              className="text-center font-semibold py-2.5 rounded-full bg-gradient-to-r from-black/80 to-purple-400 text-white shadow-md"
             >
               Get Started Free
             </a>
