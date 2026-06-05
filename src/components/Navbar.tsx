@@ -143,7 +143,7 @@ const Navbar = () => {
             </a>
             <a
               href="#signup"
-              className="text-center font-semibold py-2.5 rounded-full bg-gradient-to-r from-black/80 to-purple-400 text-white shadow-md"
+              className="text-center font-semibold py-2.5 rounded-full bg-linear-to-r from-black/80 to-purple-400 text-white shadow-md"
             >
               Get Started Free
             </a>
